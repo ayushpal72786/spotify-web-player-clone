@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer">
+
+    <!-- Favicon -->
+    <link rel="icon" href="Assests/logo.png">
+
+    <!-- Title -->
+    <title>Spotify Web Player: Music for Everyone</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts - Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="main">
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+
+            <!-- Navigation -->
+            <div class="nav">
+
+                <div class="nav-option" style="opacity: 1;">
+                    <i class="fa-solid fa-house"></i>
+                    <a href="#">Home</a>
+                </div>
+
+                <div class="nav-option">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <a href="#">Search</a>
+                </div>
+
+            </div>
+
+            <!-- Library -->
+            <div class="library">
+
+                <div class="option">
+
+                    <div class="library-option nav-option">
+                        <img src="/Assests/library_icon.png">
+                        <a href="#">My Library</a>
+                    </div>
+
+                    <div class="icons">
+                        <i class="fa-solid fa-plus"></i>
+                        <i class="fa-solid fa-arrow-right-long"></i>
+                    </div>
+
+                </div>
+
+                <div class="library-box">
+
+                    <div class="box">
+                        <p class="box-p1">Creat your forst playlist</p>
+                        <br>
+
+                        <p class="box-p2">It's easy we'll help you</p>
+                        <br>
+
+                        <button class="badge">Creat playlist</button>
+                    </div>
+
+                    <br>
+
+                    <div class="box">
+                        <p class="box-p1">Let's find some podcats to follow</p>
+                        <br>
+
+                        <p class="box-p2">We'll keep you update on new episode</p>
+                        <br>
+
+                        <button class="badge">Browse podcasts</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Main Content -->
+        <div class="main-content">
+
+            <div class="sticky-nav">
+
+                <div class="sticky-nav-img">
+                    <img src="/Assests/backward_icon.png">
+                    <img src="/Assests/forward_icon.png">
+                </div>
+
+                <div class="sticky-nav-option">
+
+                    <button class="badge">Explore Premium</button>
+
+                    <button class="badge">
+                        <i class="fa-regular fa-circle-down"></i>
+                        Install App
+                    </button>
+
+                    <i class="fa-regular fa-user"></i>
+
+                </div>
+
+            </div>
+
+
+            <h2>Recently play</h2>
+            <br>
+
+            <div class="cards-container">
+
+                <div class="card">
+
+                    <img src="/Assests/card1img.jpeg" class="card-img">
+                    <br>
+
+                    <p class="card-title">Top 50 - Global</p>
+                    <br>
+
+                    <p class="card-info">
+                        Your daily updates of the most played tracks...
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <h2>Tranding now near you</h2>
+            <br>
+
+            <div class="cards-container">
+
+                <div class="card">
+                    <img src="/Assests/card2img.jpeg" class="card-img">
+                    <br>
+
+                    <p class="card-title">Top 50 - Global</p>
+                    <br>
+
+                    <p class="card-info">
+                        Your daily updates of the most played tracks...
+                    </p>
+                </div>
+
+
+                <div class="card">
+                    <img src="/Assests/card3img.jpeg" class="card-img">
+                    <br>
+
+                    <p class="card-title">Top 50 - Global</p>
+                    <br>
+
+                    <p class="card-info">
+                        Your daily updates of the most played tracks...
+                    </p>
+                </div>
+
+
+                <div class="card">
+                    <img src="/Assests/card4img.jpeg" class="card-img">
+                    <br>
+
+                    <p class="card-title">Top 50 - Global</p>
+                    <br>
+
+                    <p class="card-info">
+                        Your daily updates of the most played tracks...
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="footer">
+                <div class="line"></div>
+            </div>
+
+        </div>
+
+
+        <!-- Music Player -->
+        <div class="music-player">
+
+
+            <!-- LEFT : ALBUM -->
+            <div class="album">
+
+                <img src="Assests/card4img.jpeg">
+
+                <div class="song-details">
+
+                    <h3>Tum Hi Ho</h3>
+
+                    <p>Arijit Singh, Mithoon</p>
+
+                </div>
+
+                <button class="add-btn">+</button>
+
+            </div>
+
+
+            <!-- MIDDLE : PLAYER -->
+            <div class="player">
+
+                <div class="player-control">
+
+                    <img src="Assests/player_icon1.png"
+                        class="player-control-icon">
+
+                    <img src="Assests/player_icon2.png"
+                        class="player-control-icon">
+
+                    <img src="Assests/player_icon3.png"
+                        class="player-control-icon"
+                        style="opacity: 1; height: 2rem;">
+
+                    <img src="Assests/player_icon4.png"
+                        class="player-control-icon">
+
+                    <img src="Assests/player_icon5.png"
+                        class="player-control-icon">
+
+                </div>
+
+
+                <div class="playback-bar">
+
+                    <span class="curr-time">00:00</span>
+
+                    <input type="range"
+                        min="0"
+                        max="100"
+                        class="progress-bar">
+
+                    <span class="tot-time">3:33</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT : CONTROL -->
+            <div class="control">
+
+                <i class="fa-solid fa-microphone"></i>
+
+                <i class="fa-solid fa-bars"></i>
+
+                <i class="fa-solid fa-maximize"></i>
+
+                <i class="fa-solid fa-volume-high"></i>
+
+                <input type="range"
+                    min="0"
+                    max="100"
+                    class="volume">
+
+                <i class="fa-solid fa-expand"></i>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
